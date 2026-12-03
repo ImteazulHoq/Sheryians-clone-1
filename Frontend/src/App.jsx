@@ -1,14 +1,11 @@
-import React from 'react'
-import Routing from './routing/Routing'
-import Home from './Pages/Home'
+import Navbar from './component/Navbar';
+import Routing from './routing/Routing';
 
-const App = () => {
+export default function App() {
   return (
-    <div className='h-screen w-full '>
-      <Home />
+    <div className="min-h-screen">
+      <Navbar />
       <Routing />
     </div>
-  )
+  );
 }
-
-export default App
