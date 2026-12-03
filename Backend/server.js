@@ -1,7 +1,6 @@
 const app = require('./src/app');
-const connectDB = require("./src/db/db")
-connectDB();
-app.listen(3000,(req,res)=>{
-    console.log("server is run..");
-    
-})
+
+const port = Number(process.env.PORT) || 3000;
+app.listen(port, () => {
+  console.log(`Server listening on port ${port}`);
+});
